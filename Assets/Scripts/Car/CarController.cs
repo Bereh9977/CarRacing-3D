@@ -103,9 +103,9 @@ public class CarController : MonoBehaviour
         // Steering is mirrored when reversing, as in pygame. The pressed key decides the direction,
         // so rolling back from a wall bounce while holding W still steers forwards.
         // It fades out below 5 m/s, so the car doesn't spin on the spot.
-        float direction = throttle != 0f ? Mathf.Sign(throttle) : Mathf.Sign(speed);
-        float turnFactor = direction * Mathf.Min(Mathf.Abs(speed) / 5f, 1f);
-        float turn = steer * turnFactor * turnSpeed;
+        float direction = Mathf.Sign(speed);
+        float turnFactor = Mathf.Min(Mathf.Abs(speed) / 5f, 1f);
+        float turn = steer * direction * turnFactor * turnSpeed;
 
         if (drift > 0f)
         {

@@ -161,12 +161,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4ff8e21310da34a56a3a6e1f8d7a9f12, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CarController
-  maxSpeed: 35
-  maxReverseSpeed: 18
-  acceleration: 125
-  coastDeceleration: 8
-  turnSpeed: 210
+  maxSpeed: 12
+  maxReverseSpeed: 6
+  acceleration: 10
+  coastDeceleration: 6
+  turnSpeed: 85
   bounceFactor: 0.65
+  spinSpeed: 720
 --- !u!114 &5899568895321834484
 MonoBehaviour:
   m_ObjectHideFlags: 0
