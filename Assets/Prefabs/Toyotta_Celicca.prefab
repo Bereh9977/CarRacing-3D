@@ -166,7 +166,7 @@ MonoBehaviour:
   acceleration: 10
   coastDeceleration: 8
   turnSpeed: 80
-  bounceFactor: 0.65
+  bounceFactor: 0.3
   spinSpeed: 720
 --- !u!114 &7700216053419101228
 MonoBehaviour:
